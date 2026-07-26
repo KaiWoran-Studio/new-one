@@ -1,0 +1,12 @@
+{
+  "name": "ahsan",
+  "version": "1.0.0",
+  "description": "ahsan",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "next.js",
+  "scripts": {
+    "test": "aha"
+  }
+}
